@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "built_at": "2026-11-22T18:44:36Z",
+  "built_at": "2026-12-24T01:04:44Z",
   "package": {
     "name": "dol_cookbook",
     "version": "0.1.10",
@@ -9,28 +9,28 @@
   },
   "git": {
     "available": true,
-    "commit": "2d424fb4fef229b60e5fe7d132dd130da6107775",
-    "short_commit": "2d424fb",
+    "commit": "139a3f337fed30040966a3437f101982ff66473a",
+    "short_commit": "139a3f3",
     "branch": "master",
     "tags": [],
     "dirty": false,
     "remote_url": "https://github.com/i2mint/dol_cookbook",
-    "commit_url": "https://github.com/i2mint/dol_cookbook/commit/2d424fb4fef229b60e5fe7d132dd130da6107775",
+    "commit_url": "https://github.com/i2mint/dol_cookbook/commit/139a3f337fed30040966a3437f101982ff66473a",
     "error": null
   },
   "ci": {
     "provider": "github",
     "repository": "i2mint/dol_cookbook",
-    "sha": "2d424fb4fef229b60e5fe7d132dd130da6107775",
+    "sha": "139a3f337fed30040966a3437f101982ff66473a",
     "sha_in_history": true,
     "ref": "refs/heads/master",
     "ref_name": "master",
-    "run_id": "45056656771",
-    "run_url": "https://github.com/i2mint/dol_cookbook/actions/runs/45056656771",
+    "run_id": "51478672617",
+    "run_url": "https://github.com/i2mint/dol_cookbook/actions/runs/51478672617",
     "server_url": "https://github.com"
   },
   "tools": {
-    "epythet": "0.2.23",
+    "epythet": "0.2.32",
     "sphinx": "9.1.1",
     "docutils": "0.22.4",
     "python": "3.12.16"
@@ -60,14 +60,16 @@
   },
   "pypi": {
     "checked": true,
-    "latest": "0.1.10",
-    "relation": "same",
+    "latest": "0.1.11",
+    "relation": "behind",
     "error": null
   },
-  "reproduce": "git clone https://github.com/i2mint/dol_cookbook && cd dol_cookbook\ngit checkout 2d424fb4fef229b60e5fe7d132dd130da6107775\npip install \"epythet==0.2.23\"\nepythet quickstart . --ignore tests/ scrap/ examples/",
+  "reproduce": "git clone https://github.com/i2mint/dol_cookbook && cd dol_cookbook\ngit checkout 139a3f337fed30040966a3437f101982ff66473a\npip install \"epythet==0.2.32\"\nepythet quickstart . --ignore tests/ scrap/ examples/",
   "warnings": [],
   "alignment": {
-    "aligned": true,
-    "notes": []
+    "aligned": false,
+    "notes": [
+      "The documented version (0.1.10) is behind the latest release on PyPI (0.1.11): `pip install dol_cookbook` gives newer code than these docs describe."
+    ]
   }
 }
